@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.12.17
+
+- Cada hito suena distinto al conseguirlo, con su propia música y sonidos. Cuanto más raro, más largo y con más efectos. LaPlacita lleva de fondo la canción del servidor, muy bajita.
+- Iconos nuevos para todos los hitos en /misiones y /titulo.
+- DonLimpio'nt pasa a ser FrikiMon: mata 150 mobs distintos. Empieza de cero.
+
 ## 1.12.16
 
 - Artifacts, entero en español, con los porcentajes que faltaban en las descripciones. Las ranuras de los objetos, también en español.
