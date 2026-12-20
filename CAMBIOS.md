@@ -1,5 +1,13 @@
 # Cambios
 
+## 1.12.19
+
+- Calendario de adviento con /adviento: cada día que entras abres la siguiente casilla, y si faltas no pierdes ninguna. Del 1 de diciembre al 6 de enero.
+- Los vecinos tienen secretos (háblales agachado), un regalo favorito que les puedes dar y contestan si saludas por el chat. Con los 20 de amigos, premio.
+- Fuente nueva en la plaza con una media luna de piedra. Tira una Luna al agua y pide un deseo.
+- La pantalla de duelos ya no se rompe y se arregla sola.
+- Puedes ocultar tu armadura con Armor Hider: el punto abre sus ajustes y la coma lo activa o desactiva.
+
 ## 1.12.18
 
 - Mercado negro nuevo: pantalla oscura por tarjetas y 8 ofertas para cada jugador que cambian cada 2 días. Las reliquias más fuertes salen menos.
