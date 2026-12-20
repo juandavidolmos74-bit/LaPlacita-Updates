@@ -1,0 +1,45 @@
+# Cambios
+
+## 1.12.11
+
+- El nombre de los jugadores ya no crece al acercarte, y de lejos encoge.
+
+## 1.12.10
+
+- `LaPlacita.exe` estrena icono.
+
+## 1.12.9
+
+- Barra de objetos con relieve y corazones con brillo.
+- Armadura, comida, burbujas y experiencia redibujadas.
+
+## 1.12.8
+
+- Los marcos de los títulos se mueven.
+- Inventario con los colores de LaPlacita.
+- Pantalla completa sin borde. Se quita y se pone con F11.
+
+## 1.12.7
+
+- Tabulador más pequeño, que se ajusta a la gente conectada.
+- Siete marcos nuevos.
+
+## 1.12.6
+
+- Tabulador nuevo, con la cabeza, el título y el marco de cada jugador.
+
+## 1.12.5
+
+- Launcher y menú del juego rediseñados.
+
+## 1.12.3
+
+- El panel enseña tus puntos de reliquia.
+
+## 1.12.2
+
+- Reliquias y artefactos.
+
+## 1.12.1
+
+- Ruleta diaria.
