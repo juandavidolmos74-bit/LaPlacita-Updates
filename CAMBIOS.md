@@ -1,5 +1,12 @@
 # Cambios
 
+## 1.12.18
+
+- Mercado negro nuevo: pantalla oscura por tarjetas y 8 ofertas para cada jugador que cambian cada 2 días. Las reliquias más fuertes salen menos.
+- Armadura de dragón siempre a la venta, del color que elijas, por 1.100 Lunas y 14 Soles. Mucho más fuerte: 26 de armadura, 8 corazones más e irrompible; con las 4 piezas, inmune al fuego y Resistencia I.
+- Los domingos, misión del dragón para quien aún no la tenga: 4 jefes distintos en el día y te llevas el set de un color al azar.
+- El Contrabandista compra siempre lo mismo, 39 objetos valiosos, y cada uno te lo vuelve a comprar a los 2 días.
+
 ## 1.12.17
 
 - Cada hito suena distinto al conseguirlo, con su propia música y sonidos. Cuanto más raro, más largo y con más efectos. LaPlacita lleva de fondo la canción del servidor, muy bajita.
