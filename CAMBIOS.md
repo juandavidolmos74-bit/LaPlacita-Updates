@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.12.16
+
+- Artifacts, entero en español, con los porcentajes que faltaban en las descripciones. Las ranuras de los objetos, también en español.
+
 ## 1.12.15
 
 - El mod de reliquias (Relics), entero en español: nombres, descripciones, habilidades y menús.
