@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.12.14
+
+- Música en el launcher y en el menú del juego. En el launcher se quita con la nota de arriba; en el juego, con el volumen de Música.
+
 ## 1.12.13
 
 - Zoom: mantén la C y ajusta con la rueda. La tecla se cambia en Controles.
