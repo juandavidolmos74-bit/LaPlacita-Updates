@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.12.12
+
+- Cada hito se anuncia en la pantalla de todos, con una animación según su rareza.
+- Nuevo hito «LaPlacita»: completa los otros 21 y gana el primer título MÍTICO, con marco propio.
+
 ## 1.12.11
 
 - El nombre de los jugadores ya no crece al acercarte, y de lejos encoge.
