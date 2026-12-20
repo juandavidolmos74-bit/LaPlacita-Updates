@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.12.20
+
+- 9 habitantes nuevos en el pueblo, con sus frases, secretos y regalo favorito: Paca, Leo, Doña Pilar, Hugo, Marta, Quique, Rocío, Abel y Toño.
+- Las misiones diarias cambian cada día sin repetirse, y la campaña semanal se pone un poco más difícil (y paga más) cada semana.
+- Armadura cosmética: con el botón del inventario te pones una armadura solo para lucir, o ninguna para que se vea tu skin. Sustituye a Armor Hider.
+
 ## 1.12.19
 
 - Calendario de adviento con /adviento: cada día que entras abres la siguiente casilla, y si faltas no pierdes ninguna. Del 1 de diciembre al 6 de enero.
