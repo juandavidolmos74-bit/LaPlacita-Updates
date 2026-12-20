@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.12.15
+
+- El mod de reliquias (Relics), entero en español: nombres, descripciones, habilidades y menús.
+
 ## 1.12.14
 
 - Música en el launcher y en el menú del juego. En el launcher se quita con la nota de arriba; en el juego, con el volumen de Música.
