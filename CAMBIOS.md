@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.12.13
+
+- Zoom: mantén la C y ajusta con la rueda. La tecla se cambia en Controles.
+- Aviso pequeño cuando alguien entra o se va.
+
 ## 1.12.12
 
 - Cada hito se anuncia en la pantalla de todos, con una animación según su rareza.
