@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.12.21
+
+- Iconos nuevos en la pantalla de misiones: dibujos de línea, uno por tipo de misión (luchar, jefe, explorar, pescar…), en rosa, dorado o menta según sea diaria, reto o encargo.
+
 ## 1.12.20
 
 - 9 habitantes nuevos en el pueblo, con sus frases, secretos y regalo favorito: Paca, Leo, Doña Pilar, Hugo, Marta, Quique, Rocío, Abel y Toño.
